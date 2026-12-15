@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": "extended_end:islands_3d_field",
+    "argument2": "extended_end:y_clamp"
+  },
+  "argument2": -0.01
+}

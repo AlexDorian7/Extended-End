@@ -1,0 +1,28 @@
+{
+      "type": "minecraft:spline",
+      "spline": {
+        "coordinate": "minecraft:y",
+        "points": [
+          {
+            "location": -224,
+            "derivative": 0,
+            "value": 0
+          },
+          {
+            "location": -192,
+            "derivative": 0,
+            "value": 1
+          },
+          {
+            "location": 192,
+            "derivative": 0,
+            "value": 1
+          },
+          {
+            "location": 224,
+            "derivative": 0,
+            "value": 0
+          }
+        ]
+      }
+    }

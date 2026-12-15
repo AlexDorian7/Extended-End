@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:noise",
+  "noise": "extended_end:islands_3d",
+  "xz_scale": 0.5,
+  "y_scale": 0.02
+}
